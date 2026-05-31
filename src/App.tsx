@@ -81,7 +81,7 @@ function App() {
 
       {/* Footer */}
       <footer className="footer">
-        <p>&copy; {new Date().getFullYear()} Phase 2 Project App. Built for CSC1390 Web Programming[cite: 2].</p>
+        <p>&copy; {new Date().getFullYear()} TaskAutomate Platform. Built for CSC1390 Web Programming[cite: 2].</p>
       </footer>
     </div>
   );
